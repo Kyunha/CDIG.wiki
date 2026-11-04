@@ -1,1 +1,0 @@
-Weekly updates following the course's guide.
